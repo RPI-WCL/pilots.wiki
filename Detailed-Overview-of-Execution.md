@@ -6,16 +6,22 @@ This page will detail instructions on how to execute a given PILOTS example and 
 
 In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.mdhttps://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
-Once this is done, execute the *engineIO* from the __pilots/util/learningmodel/engine/__ directory with the new JSON definition file as the command line argument:
+Once this is done, execute the __engineIO__ from the *pilots/util/learningmodel/engine/* directory with the new JSON definition file as the command line argument:
 
 ```bash
 python engineIO.py <training definition file>
 ```
 
+After running the __engineIO__, the __server.json__ should be updated with the new model and a new __\<learning_model\>.estimator__ should be created which corresponds to the given JSON definition file.
+
 # Running Learning Model Server
 
-A socket connection must be made with the learning model server client in order to have runtime interaction between the PILOTS runtime and the machine learning component. Therefore, before running the PILOTS program, run the learning model server by executing the *server.sh* script in __pilots/util/learningmodel/__:
+A socket connection must be made with the learning model server client in order to have runtime interaction between the PILOTS runtime and the machine learning component. Therefore, before running the PILOTS program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
 
 ```bash
 ./server.sh
 ```
+
+# Running the PILOTS program
+
+For the purposes of this overview,the dfjkdjfgb from the __examples_new_grammar/weight_errorsim/without_cruise_detection/__ directory will be used as an example.
