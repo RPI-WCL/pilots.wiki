@@ -4,7 +4,7 @@ This page details instructions on how to execute a given PILOTS example and how 
 
 # Training a Learning Model
 
-In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.mdhttps://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
+In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
 Once this is done, execute the __engineIO__ from the *pilots/util/learningmodel/engine/* directory with the new JSON definition file as the command line argument:
 
