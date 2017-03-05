@@ -24,7 +24,7 @@ A socket connection must be made with the learning model server client in order 
 
 # Running the PILOTS program
 
-*(For the purposes of this overview,the __ATR72.plt__ file from the __examples_new_grammar/weight_errorsim/without_cruise_detection/__ directory will be used as an example.)*
+*(For the purposes of this overview,the __ATR72.plt__ file from the __[examples_new_grammar/weight_errorsim/without_cruise_detection/](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt)__ directory will be used as an example.)*
 
 1. Once the previous steps are completed and a valid __.plt__ file has been selected, first run the desired output handler script for the corresponding PILOTS program.
    * *In the case of this example, run the __Handler__ executable in examples_new_grammar/weight_errorsim/*
