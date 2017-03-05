@@ -60,5 +60,5 @@ java ATR72
 ```
 
 # Additional Notes
-
+* The learning model used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
 * There is no compilation step for the output handler and for the producer because it is assumed that the corresponding java files are already compiled in a separate directory (i.e. [pilots/util/ChartServer.java](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/ChartServer.java) and [pilots/util/FileInputProducer.java](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/FileInputProducer.java))
