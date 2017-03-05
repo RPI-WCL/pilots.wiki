@@ -26,11 +26,12 @@ A socket connection must be made with the learning model server client in order 
 
 *(For the purposes of this overview,the __ATR72.plt__ file from the __examples_new_grammar/weight_errorsim/without_cruise_detection/__ directory will be used as an example.)*
 
-Once the previous steps are completed and a valid __.plt__ file has been selected, first run the desired output handler for the corresponding PILOTS program *(for example, run the __Handler__ executable in examples_new_grammar/weight_errorsim/)* 
-
-Next, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page. *In the case of this example, apply these instructions to the __ATR72.plt__ file in examples_new_grammar/weight_errorsim/without_cruise_detection/ directory.*
-
-Finally, run the necessary __producer__ that will provide the input data. *In the case of this example, run either __producer_error__ or __producer_real__.* 
+1. Once the previous steps are completed and a valid __.plt__ file has been selected, first run the desired output handler for the corresponding PILOTS program.
+   * *In the case of this example, run the __Handler__ executable in examples_new_grammar/weight_errorsim/*
+2. Next, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page. 
+   * *In the case of this example, apply these instructions to the __ATR72.plt__ file in* examples_new_grammar/weight_errorsim/without_cruise_detection/ directory.
+3. Finally, run the necessary __producer__ that will provide the input data. 
+   * *In the case of this example, run either __producer_error__ or __producer_real__.*
 
 
 
