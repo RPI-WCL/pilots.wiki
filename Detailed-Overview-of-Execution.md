@@ -2,6 +2,11 @@
 
 This page details instructions on how to execute a given PILOTS example and how to interact with the learning model.
 
+Running a PILOTS program entails updating the machine learning server and generating new estimator files with new learning model definitions (with corresponding data) and using a PILOTS script to interact with the server to predict using these predefined models.
+
+[[images/interaction_diagram.png]]
+*Overview of Interaction with Machine Learning Component*
+
 # Training a Learning Model
 
 In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
