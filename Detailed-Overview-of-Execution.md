@@ -35,22 +35,26 @@ A socket connection must be made with the learning model server client in order 
 
 To summarize, the following commands would be executed for the ATR72 example:
 
+*in pilots/examples_new_grammar/weight_errorsim:*
 ```bash
 ./Handler
 ```
 
+*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection:*
 ```bash
 plc ATR72.plt
 ```
 
+*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection:*
 ```bash
 javac ATR72.java
 ```
-
+*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection:*
 ```bash
 java ATR72
 ```
 
+*in pilots/examples_new_grammar/weight_errorsim:*
 ```bash
 ./producer_error
 ```
