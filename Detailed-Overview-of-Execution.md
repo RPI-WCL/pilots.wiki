@@ -33,5 +33,25 @@ A socket connection must be made with the learning model server client in order 
 3. Finally, run the necessary __producer__ that will provide the input data. 
    * *In the case of this example, run either __producer_error__ or __producer_real__.*
 
+To summarize, the following commands would be executed for the ATR72 example:
 
+```bash
+./Handler
+```
+
+```bash
+plc ATR72.plt
+```
+
+```bash
+javac ATR72.java
+```
+
+```bash
+java ATR72
+```
+
+```bash
+./producer_error
+```
 
