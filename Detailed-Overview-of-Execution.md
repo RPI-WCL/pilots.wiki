@@ -25,3 +25,5 @@ A socket connection must be made with the learning model server client in order 
 # Running the PILOTS program
 
 *(For the purposes of this overview,the __ATR72.plt__ file from the __examples_new_grammar/weight_errorsim/without_cruise_detection/__ directory will be used as an example.)*
+
+Once the previous steps are completed and a valid __.plt__ file has been selected, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page.
