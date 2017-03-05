@@ -24,4 +24,4 @@ A socket connection must be made with the learning model server client in order 
 
 # Running the PILOTS program
 
-For the purposes of this overview,the dfjkdjfgb from the __examples_new_grammar/weight_errorsim/without_cruise_detection/__ directory will be used as an example.
+*(For the purposes of this overview,the __ATR72.plt__ file from the __examples_new_grammar/weight_errorsim/without_cruise_detection/__ directory will be used as an example.)*
