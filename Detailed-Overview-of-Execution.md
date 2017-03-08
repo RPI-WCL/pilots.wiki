@@ -54,9 +54,9 @@ plc ATR72.plt
 ```bash
 javac ATR72.java
 ```
-*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection:*
+*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection (this is also the same as running the [script](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/atr72)):*
 ```bash
-java ATR72
+java -DcurrLocTime=pilots.runtime.SimTimeService -DtimeSpan="2016-07-22 004837-0400~2016-07-22 010710-0400" ATR72 -input=8888 -outputs=127.0.0.1:9999,127.0.0.1:9998 -omega=1 -tauh=0.99
 ```
 
 *in pilots/examples_new_grammar/weight_errorsim:*
