@@ -19,9 +19,9 @@ python engineIO.py <training definition file>
 
 After running the __engineIO__, the __server.json__ should be updated with the new model and a new __\<learning_model\>.estimator__ should be created which corresponds to the given JSON definition file.
 
-# Running Learning Model Server
+# Running Learning Model Server (Online Learning)
 
-A socket connection must be made with the learning model server client in order to have runtime interaction between the PILOTS runtime and the machine learning component. Therefore, before running the PILOTS program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
+A socket connection must be made with the learning model server client in order to incorporate online learning with the PILOTS program. Therefore, before running the PILOTS program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
 
 ```bash
 ./server.sh
@@ -67,7 +67,7 @@ java -DcurrLocTime=pilots.runtime.SimTimeService -DtimeSpan="2016-07-22 004837-0
 # Additional Notes
 * The learning model used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
 
-(In the ATR72 example, the id __linear__ was used in both the [ATR72.plt file](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
+(In the ATR72 example, the id __linear__ was used in both the [PredictionTest.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTest.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
 
 [[images/id_comparison.png]]
 
