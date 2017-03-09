@@ -12,7 +12,7 @@ The steps for executing a PILOTS program with a machine learning component are b
 1. Train any new necessary learning models
 2. *(If using online learning)* Run the learning model server
 3. Compile and run the PLT program with Producer and Output Handler
-4. *(If using simulation) Output producer data to Output Handler
+4. *(If using simulation)* Output producer data to Output Handler
 
 # Training a Learning Model
 
@@ -29,13 +29,15 @@ python engineIO.py <training definition file>
 
 After running the __engineIO__, the __server.json__ should be updated with the new model and a new __\<learning_model\>.estimator__ should be created which corresponds to the given JSON definition file.
 
-# Running Learning Model Server (Online Learning)
+# Running Learning Model Server
 
-A socket connection must be made with the learning model server client in order to incorporate __online learning__ with the PILOTS program. Therefore, before running the PILOTS program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
+A socket connection must be made with the learning model server client in order to interact with the PILOTS machine learning component. Therefore, before running the __plt__ program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
 
 ```bash
 ./server.sh
 ```
+
+When the server is run, any new “.estimator” files will be loaded into the predictive server (loading the models defined in server.json)
 
 # Running the PLT program with Producer and Output Handler
 
