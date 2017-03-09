@@ -36,3 +36,9 @@ To produce the simulation, execute __[PredictionTestProducer](https://github.com
 ## Output simulated data to the Output Handler:
 
 In __Terminal 3__, press __enter__. (After this, some warning messages may appear in this terminal, but they do not hinder the simulation.)
+
+## Final Output
+
+If these steps are executed correctly, you should observe the following output in the Output Handler:
+
+[[images/PredictionTest_example_graph.png]]
