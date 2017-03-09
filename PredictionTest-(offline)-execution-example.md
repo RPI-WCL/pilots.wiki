@@ -25,15 +25,13 @@ In __Terminal 3__, compile the generated __PredictionTest.java__ in *examples_ne
 javac PredictionTest.java
 ```
 
-In __Terminal 3__, execute the new ATR72 class file with the appropriate arguments. To simplify this process, execute the script __[atr72](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/atr72)__ in *examples_new_grammar/weight_errorsim/without_cruise_detection*.
+In __Terminal 3__, execute the new PredictionTest class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTest)__ in *examples_new_grammar/PredictionTest*.
 
 ## Run the Producer:
 
 In __Terminal 4__:
 
-To produce the simulation that includes intentional error, execute __[producer_error](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/producer_error)__ in *examples_new_grammar/weight_errorsim*.
-
-To produce the simulation that does not include the intentional error, execute __[producer_real](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/producer_real)__ in *examples_new_grammar/weight_errorsim*.
+To produce the simulation, execute __[PredictionTestProducer](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTestProducer)__ in *examples_new_grammar/PredictionTest*.
 
 ## Output simulated data to the Output Handler:
 
