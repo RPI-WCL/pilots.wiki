@@ -50,7 +50,7 @@ For a more complex example, refer to the ATR72 weight_errorsim example.
 # Additional Notes
 * The learning model used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
 
-(In the PredictionTest example, the id __linear__ was used in both the [PredictionTest.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTest.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
+(In the ATR72 example, the id __linear__ was used in both the [ATR72.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
 
 [[images/id_comparison.png]]
 
