@@ -18,6 +18,9 @@ The steps for executing a PILOTS program with a machine learning component are b
 
 In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
+In [server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json), add the loading path of the “.estimator” file with the name to be exposed to PILOTS program.
+For example, look at the [linear regression model component](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8) of the server.json file. 
+
 Once this is done, execute the __engineIO__ from the *pilots/util/learningmodel/engine/* directory with the new JSON definition file as the command line argument:
 
 ```bash
