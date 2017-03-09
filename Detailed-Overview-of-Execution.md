@@ -10,8 +10,9 @@ Running a PILOTS program entails updating the machine learning server and genera
 The steps for executing a PILOTS program with a machine learning component are broken down as follows:
 
 1. Train any new necessary learning models
-2. *(If using online learning)* Run the learning model serveer
+2. *(If using online learning)* Run the learning model server
 3. Compile and run the PLT program with Producer and Output Handler
+4. *(If using simulation) Output producer data to Output Handler
 
 # Training a Learning Model
 
@@ -35,13 +36,19 @@ A socket connection must be made with the learning model server client in order 
 
 # Running the PLT program with Producer and Output Handler
 
-1. Once the previous steps are completed and a valid __.plt__ file has been selected, first run the desired output handler script for the corresponding PILOTS program in a new terminal.
-2. Next, in a separate terminal, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page. This involves the PILOTS compiler, javac, and execution.
+Once the previous procedures are completed, follow these 3 main steps:
+
+1. Run the desired output handler script for the corresponding PILOTS program in a new terminal.
+2. In a separate terminal, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page. This involves the PILOTS compiler, javac, and execution.
    * If you are running a simulation in which all the pre-existing producer data is sent at once, compile the _plt_ file using the command *__plcsim__*
    * If you are running a real-time program in which the producer data is continuously streamed, compile the _plt_ file using the command *__plc__*
-3. Finally, in a separate terminal, run the necessary __producer__ script that will provide the input data. 
+3. In a separate terminal, run the necessary __producer__ script that will provide the input data. 
 
-#Examples
+# Output Producer Data to Output Handler (Simulation)
+
+If a simulation is being run, go back to the terminal running the class generated from the plt file, and press __enter__. (After this, some warning messages may appear in this terminal, but they do not hinder the simulation.)
+
+# Examples
 
 For a simple example of the execution of a PILOTS program with the machine learning component (offline), refer to the PredictionTest example.
 
