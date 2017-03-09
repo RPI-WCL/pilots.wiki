@@ -7,6 +7,11 @@ Running a PILOTS program entails updating the machine learning server and genera
 [[images/interaction_diagram.png]]
 *Overview of Interaction with Machine Learning Component*
 
+The steps for executing a PILOTS program with a machine learning component are broken down as follows:
+1. Train any new necessary learning models
+2. (If using online learning) Run the learning model serveer
+3. Compile and run the PLT program with Producer and Output Handler
+
 # Training a Learning Model
 
 In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
@@ -21,53 +26,30 @@ After running the __engineIO__, the __server.json__ should be updated with the n
 
 # Running Learning Model Server (Online Learning)
 
-A socket connection must be made with the learning model server client in order to incorporate online learning with the PILOTS program. Therefore, before running the PILOTS program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
+A socket connection must be made with the learning model server client in order to incorporate __online learning__ with the PILOTS program. Therefore, before running the PILOTS program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
 
 ```bash
 ./server.sh
 ```
 
-# Running the PILOTS program
-
-*(For the purposes of this overview,the __ATR72.plt__ file from the __[examples_new_grammar/weight_errorsim/without_cruise_detection/](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt)__ directory will be used as an example.)*
+# Running the PLT program with Producer and Output Handler
 
 1. Once the previous steps are completed and a valid __.plt__ file has been selected, first run the desired output handler script for the corresponding PILOTS program in a new terminal.
-   * *In the case of this example, run the __Handler__ executable in examples_new_grammar/weight_errorsim/*
-2. Next, in a separate terminal, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page. 
-   * *In the case of this example, apply these instructions to the __ATR72.plt__ file in* examples_new_grammar/weight_errorsim/without_cruise_detection/ directory.
+2. Next, in a separate terminal, follow the instructions in the [Compiling and running a program](https://wcl.cs.rpi.edu/pilots/tutorial/running.html) section of the *PILOTS: Running Tutorial* page. This involves the PILOTS compiler, javac, and execution.
+   * If you are running a simulation in which all the pre-existing producer data is sent at once, compile the _plt_ file using the command *__plcsim__*
+   * If you are running a real-time program in which the producer data is continuously streamed, compile the _plt_ file using the command *__plc__*
 3. Finally, in a separate terminal, run the necessary __producer__ script that will provide the input data. 
-   * *In the case of this example, run either __producer_error__ or __producer_real__.*
 
-To summarize, the following commands would be executed for the ATR72 example:
+#Examples
 
-*in pilots/examples_new_grammar/weight_errorsim:*
-```bash
-./Handler
-```
+For a simple example of the execution of a PILOTS program with the machine learning component (offline), refer to the PredictionTest example.
 
-*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection:*
-```bash
-plc ATR72.plt
-```
-
-*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection:*
-```bash
-javac ATR72.java
-```
-*in pilots/examples_new_grammar/weight_errorsim/without_cruise_detection (this is also the same as running the [script](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/atr72)):*
-```bash
-java -DcurrLocTime=pilots.runtime.SimTimeService -DtimeSpan="2016-07-22 004837-0400~2016-07-22 010710-0400" ATR72 -input=8888 -outputs=127.0.0.1:9999,127.0.0.1:9998 -omega=1 -tauh=0.99
-```
-
-*in pilots/examples_new_grammar/weight_errorsim:*
-```bash
-./producer_error
-```
+For a more complex example, refer to the ATR72 weight_errorsim example.
 
 # Additional Notes
 * The learning model used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
 
-(In the ATR72 example, the id __linear__ was used in both the [PredictionTest.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTest.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
+(In the PredictionTest example, the id __linear__ was used in both the [PredictionTest.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTest.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
 
 [[images/id_comparison.png]]
 
