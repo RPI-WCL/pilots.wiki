@@ -45,7 +45,7 @@ A socket connection must be made with the learning model server client in order 
 
 For a simple example of the execution of a PILOTS program with the machine learning component (offline), refer to the PredictionTest example.
 
-For a more complex example, refer to the ATR72 weight_errorsim example.
+For a more complex example, refer to the [ATR72 weight_errorsim example](https://github.com/RPI-WCL/pilots/wiki/ATR72-execution-example).
 
 # Additional Notes
 * The learning model used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
