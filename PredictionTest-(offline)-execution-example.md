@@ -1,0 +1,40 @@
+## Add definition for linear regression model:
+
+Make sure the definition file is added to *pilots/util/learningmodel/engine/definitions*: [regression_config.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/regression_config.json)
+
+Make sure the data file is added to *pilots/util/learningmodel/engine/data*: [training.csv](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/training.csv)
+
+In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
+```bash
+python engineIO.py definitions/regression_config.json
+```
+
+## Run the Output Handler:
+
+In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/outputHandler)__ in *examples_new_grammar/PredictionTest*.
+
+## Compile and Run the PLT file:
+
+In __Terminal 3__, compile __[PredictionTest.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTest.plt)__ in *examples_new_grammar/PredictionTest* using the command:
+```bash
+plcsim PredictionTest.plt
+```
+
+In __Terminal 3__, compile the generated __PredictionTest.java__ in *examples_new_grammar/PredictionTest*:
+```bash
+javac PredictionTest.java
+```
+
+In __Terminal 3__, execute the new ATR72 class file with the appropriate arguments. To simplify this process, execute the script __[atr72](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/atr72)__ in *examples_new_grammar/weight_errorsim/without_cruise_detection*.
+
+## Run the Producer:
+
+In __Terminal 4__:
+
+To produce the simulation that includes intentional error, execute __[producer_error](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/producer_error)__ in *examples_new_grammar/weight_errorsim*.
+
+To produce the simulation that does not include the intentional error, execute __[producer_real](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/producer_real)__ in *examples_new_grammar/weight_errorsim*.
+
+## Output simulated data to the Output Handler:
+
+In __Terminal 3__, press __enter__. (After this, some warning messages may appear in this terminal, but they do not hinder the simulation.)
