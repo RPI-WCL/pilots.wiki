@@ -37,9 +37,7 @@ In __Terminal 3__, execute the new PredictionTest class file with the appropriat
 
 ## Run the Producer:
 
-In __Terminal 4__:
-
-To produce the simulation, execute __[PredictionTestProducer](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTestProducer)__ in *examples_new_grammar/PredictionTest*.
+In __Terminal 4__, in order to produce the simulation, execute __[PredictionTestProducer](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/PredictionTestProducer)__ in *examples_new_grammar/PredictionTest*.
 
 ## Output simulated data to the Output Handler:
 
