@@ -2,7 +2,7 @@
 
 This page details instructions on how to execute a given PILOTS example and how to interact with the learning model.
 
-Running a PILOTS program entails updating the machine learning server and generating new estimator files with new learning model definitions (with corresponding data) and using a PILOTS script to interact with the server to predict using these predefined models.
+Running a PILOTS program entails updating the machine learning server, generating new estimator files with new learning model definitions (with corresponding data), and using a PILOTS script to interact with the server to predict results using predefined models.
 
 [[images/interaction_diagram.png]]
 *Overview of Interaction with Machine Learning Component*
