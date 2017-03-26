@@ -39,6 +39,8 @@ A socket connection must be made with the learning model server client in order 
 
 When the server is run, any new “.estimator” files will be loaded into the predictive server (loading the models defined in server.json)
 
+(note: you may need to wait a few seconds for the server to start up)
+
 # Running the plt program with Producer and Output Handler
 
 Once the previous procedures are completed, follow these 3 main steps:
