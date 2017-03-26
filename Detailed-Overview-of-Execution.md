@@ -16,7 +16,7 @@ The steps for executing a PILOTS program with a machine learning component are b
 
 # Training a Learning Model
 
-In order to train a new model for the machine learning component in this project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
+In order to train a new model for the machine learning component in the PILOTS project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
 In [server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json), add the loading path of the “.estimator” file with the name to be exposed to PILOTS program.
 For example, look at the [linear regression model component](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8) of the server.json file. 
@@ -49,7 +49,7 @@ Once the previous procedures are completed, follow these 3 main steps:
    * If you are running a real-time program in which the producer data is continuously streamed, compile the _plt_ file using the command *__plc__*
 3. In a separate terminal, run the necessary __producer__ script that will provide the input data. 
 
-# Output Producer Data to Output Handler (Simulation)
+# *(If using simulation)* Output Producer Data to Output Handler
 
 If a simulation is being run, go back to the terminal running the class generated from the plt file, and press __enter__. (After this, some warning messages may appear in this terminal, but they do not hinder the simulation.)
 
