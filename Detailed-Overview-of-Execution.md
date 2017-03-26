@@ -11,7 +11,7 @@ The steps for executing a PILOTS program with a machine learning component are b
 
 1. Train any new necessary learning models
 2. Run the learning model server
-3. Compile and run the PLT program with Producer and Output Handler
+3. Compile and run the plt program with Producer and Output Handler
 4. *(If using simulation)* Output producer data to Output Handler
 
 # Training a Learning Model
