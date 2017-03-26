@@ -45,6 +45,6 @@ In __Terminal 3__, press __enter__. (After this, some warning messages may appea
 
 ## Final Output
 
-If these steps are executed correctly, you should observe the following output in the Output Handler:
+If these steps are executed correctly, you should observe the following output in the __Output Handler__ (terminal 2):
 
 [[images/PredictionTest_example_graph.png]]
