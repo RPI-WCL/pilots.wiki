@@ -17,6 +17,8 @@ python engineIO.py definitions/regression_config.json
 
 In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.sh)__ in *pilots/util/learningmodel/engine*
 
+(note: you may need to wait a few seconds for the server to start up)
+
 ## Run the Output Handler:
 
 In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest/outputHandler)__ in *examples_new_grammar/PredictionTest*.
