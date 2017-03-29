@@ -1,14 +1,19 @@
 ## Add definition for linear regression model:
 
-Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
-* [regression_config.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/regression_config.json)
+* Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
+  * [regression_config.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/regression_config.json)
 
-Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*:
-* [training.csv](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/training.csv)
+* Make sure the following schema file is added to pilots/util/learningmodel/engine/definitions:
+  * (Placeholder)
 
-Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8).
+* Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*:
+  * [training.csv](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/training.csv)
 
-In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
+* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8).
+
+* Make sure server.json in pilots/util/learningmodel/engine is edited to include the new learning model by adding these lines (placeholder).
+
+* In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
 ```bash
 python engineIO.py definitions/regression_config.json
 ```
