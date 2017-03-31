@@ -1,21 +1,22 @@
 ## Add definition for linear regression model:
 
 * Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
-  * (Placeholder)
+  * [regression_twice.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilhttps://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/definitions/regression_twice.json)
 
-* Make sure the following schema file is added to pilots/util/learningmodel/engine/definitions:
-  * (Placeholder)
+* Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/definitions*:
+  * [twice_schema.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_schema.json)
 
-* Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*:
-  * (Placeholder)
+* Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*: 
+  * [twice_training.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_training.csv)
 
-* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding these lines (placeholder).
+* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L9-L14).
+
+* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/scbase/algorithms.py#L7).
 
 * In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
 ```bash
-python engineIO.py definitions/regression_config.json
+python engineIO.py definitions/regression_twice.json
 ```
-
 ## Run the learning model server:
 
 In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.sh)__ in *pilots/util/learningmodel/engine*
