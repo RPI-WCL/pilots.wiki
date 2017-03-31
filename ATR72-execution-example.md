@@ -1,22 +1,6 @@
 ## Add definition for linear regression model:
 
-* Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
-  * [regression_config.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/regression_config.json)
-
-* Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/definitions*:
-  * [schema.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/schema.json)
-
-* Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*: 
-  * [training.csv](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/training.csv)
-
-* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8).
-
-* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/scbase/algorithms.py#L6).
-
-* In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
-```bash
-python engineIO.py definitions/regression_config.json
-```
+(Placeholder)
 
 ## Run the learning model server:
 
