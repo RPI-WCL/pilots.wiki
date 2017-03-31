@@ -7,5 +7,5 @@
 * [Detailed Overview of Execution](https://github.com/RPI-WCL/pilots/wiki/Detailed-Overview-of-Execution)
 
 ### Detailed examples:
-* [PredictionTest (simple)](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-(offline)-execution-example)
+* [PredictionTest (simple)](https://github.com/RPI-WCL/pilots/wiki/ATR72-execution-example)
 * [ATR72 (complex)](https://github.com/RPI-WCL/pilots/wiki/ATR72-(online)-execution-example)
