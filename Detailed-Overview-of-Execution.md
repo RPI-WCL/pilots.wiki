@@ -9,10 +9,30 @@ Running a PILOTS program entails updating the machine learning server, generatin
 
 The steps for executing a PILOTS program with a machine learning component are broken down as follows:
 
-1. Train any new necessary learning models
-2. Run the learning model server
-3. Compile and run the plt program with Producer and Output Handler
-4. *(If using simulation)* Output producer data to Output Handler
+1. Build a PILOTS jar file (from home directory)
+2. Configure CLASSPATH (from home directory)
+3. Train any new necessary learning models
+4. Run the learning model server
+5. Compile and run the plt program with Producer and Output Handler
+6. *(If using simulation)* Output producer data to Output Handler
+
+# Building a PILOTS jar file
+
+  In `$PILOTS_HOME`, run the [build script](https://github.com/RPI-WCL/pilots/blob/learn_dev/build.sh):
+  ~~~
+  $ ./build.sh    // (for Windows, use build.bat instead)
+  ~~~
+  
+After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` directory.
+
+# Configure CLASSPATH 
+
+  When using the PILOTS libraries, be sure that your java CLASSPATH includes the three .jar files found in `$PILOTS_HOME/lib` (i.e., jfreechar-1.0.14.jar, jcommon-1.0.17.jar, and pilots.jar). 
+  
+ An example of setting the CLASSPATH along with some recommended aliases has been provided in the [`$PILOTS_HOME/setenv`](https://github.com/RPI-WCL/pilots/blob/learn_dev/setenv) script. To use it, run
+  ~~~
+  $ source setenv
+  ~~~
 
 # Training a Learning Model
 
