@@ -16,7 +16,7 @@ The steps for executing a PILOTS program with a machine learning component are b
 5. Compile and run the plt program with Producer and Output Handler
 6. *(If using simulation)* Output producer data to Output Handler
 
-# Building a PILOTS jar file
+# Build a PILOTS jar file
 
   In `$PILOTS_HOME`, run the [build script](https://github.com/RPI-WCL/pilots/blob/learn_dev/build.sh):
   ~~~
