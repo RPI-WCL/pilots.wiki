@@ -81,7 +81,9 @@ If a simulation is being run, go back to the terminal running the class generate
 
 # Examples
 
-For a simple example of the execution of a PILOTS program with the machine learning component (offline), refer to the [PredictionTest example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-execution-example).
+For some simple examples of the execution of a PILOTS program with the machine learning component (offline), refer to the:
+* [PredictionTest Linear Regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-execution-example)
+* [PredictionTest Dynamic Bayes Classifier example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-dynamic-bayes-classifier-example)
 
 For a more complex example, refer to the [ATR72 weight_errorsim example](https://github.com/RPI-WCL/pilots/wiki/ATR72-execution-example).
 
