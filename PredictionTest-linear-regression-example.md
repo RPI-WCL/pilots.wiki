@@ -35,6 +35,12 @@ In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/l
 
 (note: you may need to wait a few seconds for the server to start up)
 
+## Add Data for Producers
+
+Make sure that the following __data files__ are added to *data/PredictionTest_twice*:
+* [a.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_twice/a.txt)
+* [c.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_twice/c.txt)
+
 ## Run the Output Handler:
 
 In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*.
@@ -69,4 +75,4 @@ If these steps are executed correctly, you should observe the following output i
 
 [[images/prediction_twice_modified.png]]
 
-Notice that this result is very similar to the [Twice (simulated mode)](https://wcl.cs.rpi.edu/pilots/tutorial/examples.html) example. In that example, the output of input __a__ was *explicitly* defined as __twice__ that of __a__. In this learning model example, the output of input __a__ was *learned* to be about __twice__ that of __a__.
+Notice that this result is very similar to the [Twice (simulated mode)](https://wcl.cs.rpi.edu/pilots/tutorial/examples.html) example. In that example, the output of input __a__ (b) was *explicitly* defined as __twice__ that of __a__. In this learning model example, the output of input __a__ (c) was *learned* to be about __twice__ that of __a__.
