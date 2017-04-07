@@ -9,17 +9,17 @@
   
 After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` directory.
 
-## Add definition for linear regression model:
+## Add definition for dynamic Bayes classifier model:
 
 * Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
-  * [regression_twice.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilhttps://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/definitions/regression_twice.json)
+  * [bayes_prediction_test.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/definitions/bayes_prediction_test.json)
 
 * Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/definitions*:
-  * [twice_schema.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_schema.json)
+  * [prediction_test_mode_schema.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/prediction_test_mode_schema.json)
 
 * Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*: 
-  * [twice_training.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_training.csv)
-    * *(Notice that this data file maintains an approximate linear pattern of __b = 2a__ with some variation.)*
+  * [prediction_test_mode.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/prediction_test_mode.csv)
+    * *(Notice that this data file classifies mode 0 when b/a=2 and mode 1 when b/a=3.)*
 
 * Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L9-L14).
 
