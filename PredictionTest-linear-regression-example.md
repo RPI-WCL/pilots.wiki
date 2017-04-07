@@ -9,15 +9,6 @@
   
 After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` directory.
 
-## Configure CLASSPATH 
-
-  When using the PILOTS libraries, be sure that your java CLASSPATH includes the three .jar files found in `$PILOTS_HOME/lib` (i.e., jfreechar-1.0.14.jar, jcommon-1.0.17.jar, and pilots.jar). 
-  
- An example of setting the CLASSPATH along with some recommended aliases has been provided in the [`$PILOTS_HOME/setenv`](https://github.com/RPI-WCL/pilots/blob/learn_dev/setenv) script. To use it, run
-  ~~~
-  $ source setenv
-  ~~~
-
 ## Add definition for linear regression model:
 
 * Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
