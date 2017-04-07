@@ -12,9 +12,10 @@ The steps for executing a PILOTS program with a machine learning component are b
 1. Build a PILOTS jar file (from home directory)
 2. Configure CLASSPATH (from home directory)
 3. Train any new necessary learning models
-4. Run the learning model server
-5. Compile and run the plt program with Producer and Output Handler
-6. *(If using simulation)* Output producer data to Output Handler
+4. *(If using simulation)* Add Data for Producers
+5. Run the learning model server
+6. Compile and run the plt program with Producer and Output Handler
+7. *(If using simulation)* Output producer data to Output Handler
 
 # Build a PILOTS jar file
 
@@ -52,6 +53,10 @@ python engineIO.py <training definition file>
 ```
 
 After running the __engineIO__, the __server.json__ should be updated with the new model and a new __\<learning_model\>.estimator__ should be created which corresponds to the given JSON definition file.
+
+# Add Data for Producers
+
+Make sure that the data that you intend to use for your producers in a simulation are stored in the [data directory](https://github.com/RPI-WCL/pilots/tree/learn_dev/data)
 
 # Running Learning Model Server
 
