@@ -7,4 +7,5 @@
 * [Detailed Overview of Execution](https://github.com/RPI-WCL/pilots/wiki/Detailed-Overview-of-Execution)
 
 ### Detailed examples:
-* [PredictionTest (simple)](https://github.com/RPI-WCL/pilots/wiki/ATR72-execution-example)
+* [PredictionTest linear regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-regression-example)
+* [PredictionTest dynamic bayes classifier example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-dynamic-bayes-classifier-example)
