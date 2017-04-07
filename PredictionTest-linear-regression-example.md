@@ -37,21 +37,23 @@ In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/l
 
 ## Run the Output Handler:
 
-In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest/outputHandler)__ in *examples_new_grammar/PredictionTest*.
+In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*.
 
 ## Compile and Run the PLT file:
 
-In __Terminal 3__, compile __[PredictionTest.plt](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest/PredictionTest.plt)__ in *examples_new_grammar/PredictionTest* using the command:
+In __Terminal 3__, compile __[PredictionTest_twice.plt](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twice.plt)__ in *examples_new_grammar/PredictionTest_twice* using the command:
 ```bash
-plcsim PredictionTest.plt
+plcsim PredictionTest_twice.plt
 ```
 
-In __Terminal 3__, compile the generated __PredictionTest.java__ in *examples_new_grammar/PredictionTest*:
+In __Terminal 3__, compile the generated __PredictionTest_twice.java__ in *examples_new_grammar/PredictionTest_twice*:
 ```bash
-javac PredictionTest.java
+javac PredictionTest_twice.java
 ```
 
-In __Terminal 3__, execute the new PredictionTest class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest/PredictionTest)__ in *examples_new_grammar/PredictionTest*.
+In __Terminal 3__, execute the new PredictionTest_twice class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_twice](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twice)__ in *examples_new_grammar/PredictionTest_twice*.
+
+(Notice that the classpath is defined within this execution script.)
 
 ## Run the Producer:
 
