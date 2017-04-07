@@ -37,9 +37,8 @@ In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/l
 
 ## Add Data for Producers
 
-Make sure that the following __data files__ are added to *data/PredictionTest_twice*:
-* [a.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_twice/a.txt)
-* [c.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_twice/c.txt)
+Make sure that the following __data file__ is added to *data/PredictionTest_mode*:
+* [data.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_mode/data.txt)
 
 ## Run the Output Handler:
 
