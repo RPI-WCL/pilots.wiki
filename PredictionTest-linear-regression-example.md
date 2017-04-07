@@ -19,6 +19,7 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
 
 * Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*: 
   * [twice_training.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_training.csv)
+    * *(Notice that this data file maintains an approximate linear pattern of __b = 2a__ with some variation.)*
 
 * Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L9-L14).
 
