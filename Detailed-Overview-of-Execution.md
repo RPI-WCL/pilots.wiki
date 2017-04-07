@@ -56,7 +56,7 @@ After running the __engineIO__, the __server.json__ should be updated with the n
 
 # Add Data for Producers
 
-Make sure that the data that you intend to use for your producers in a simulation are stored in the [data directory](https://github.com/RPI-WCL/pilots/tree/learn_dev/data)
+Make sure that the data that you intend to use for your producers in a simulation are stored in the [data directory](https://github.com/RPI-WCL/pilots/tree/learn_dev/data).
 
 # Running Learning Model Server
 
