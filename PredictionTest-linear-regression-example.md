@@ -67,6 +67,6 @@ In __Terminal 3__, press __enter__. (After this, some warning messages may appea
 
 If these steps are executed correctly, you should observe the following output in the __Output Handler__ (terminal 2):
 
-[[images/PredictionTest_example_graph.png]]
+[[images/prediction_twice_modified.png]]
 
 Notice that this result is very similar to the [Twice (simulated mode)](https://wcl.cs.rpi.edu/pilots/tutorial/examples.html) example. In that example, the output of input __a__ was *explicitly* defined as __twice__ that of __a__. In this learning model example, the output of input __a__ was *learned* to be about __twice__ that of __a__.
