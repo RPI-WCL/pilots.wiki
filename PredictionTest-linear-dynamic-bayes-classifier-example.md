@@ -21,13 +21,13 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
   * [prediction_test_mode.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/prediction_test_mode.csv)
     * *(Notice that this data file classifies mode 0 when b/a=2 and mode 1 when b/a=3.)*
 
-* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L9-L14).
+* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L15-L20).
 
-* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/scbase/algorithms.py#L7).
+* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/scbase/algorithms.py#L10).
 
 * In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
 ```bash
-python engineIO.py definitions/regression_twice.json
+python engineIO.py definitions/bayes_prediction_test.json
 ```
 ## Run the learning model server:
 
