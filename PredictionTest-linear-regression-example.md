@@ -57,7 +57,7 @@ In __Terminal 3__, execute the new PredictionTest_twice class file with the appr
 
 ## Run the Producer:
 
-In __Terminal 4__, in order to produce the simulation, execute __[PredictionTestProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest/PredictionTestProducer)__ in *examples_new_grammar/PredictionTest*.
+In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples_new_grammar/PredictionTest_twice*.
 
 ## Output simulated data to the Output Handler:
 
