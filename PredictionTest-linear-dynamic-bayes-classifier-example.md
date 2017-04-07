@@ -46,23 +46,23 @@ In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/b
 
 ## Compile and Run the PLT file:
 
-In __Terminal 3__, compile __[PredictionTest_twice.plt](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twice.plt)__ in *examples_new_grammar/PredictionTest_twice* using the command:
+In __Terminal 3__, compile __[PredictionTest_mode.plt](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_mode/PredictionTest_mode.plt)__ in *examples_new_grammar/PredictionTest_mode* using the command:
 ```bash
-plcsim PredictionTest_twice.plt
+plcsim PredictionTest_mode.plt
 ```
 
-In __Terminal 3__, compile the generated __PredictionTest_twice.java__ in *examples_new_grammar/PredictionTest_twice*:
+In __Terminal 3__, compile the generated __PredictionTest_mode.java__ in *examples_new_grammar/PredictionTest_mode*:
 ```bash
-javac PredictionTest_twice.java
+javac PredictionTest_mode.java
 ```
 
-In __Terminal 3__, execute the new PredictionTest_twice class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_twice](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twice)__ in *examples_new_grammar/PredictionTest_twice*.
+In __Terminal 3__, execute the new PredictionTest_mode class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_mode](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_mode/PredictionTest_mode)__ in *examples_new_grammar/PredictionTest_mode*.
 
 (Notice that the classpath is defined within this execution script.)
 
 ## Run the Producer:
 
-In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples_new_grammar/PredictionTest_twice*.
+In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_modeProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_mode/PredictionTest_modeProducer)__ in *examples_new_grammar/PredictionTest_mode*.
 
 ## Output simulated data to the Output Handler:
 
