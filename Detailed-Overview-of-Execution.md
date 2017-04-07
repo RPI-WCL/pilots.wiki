@@ -88,10 +88,7 @@ If a simulation is being run, go back to the terminal running the class generate
 
 For some simple examples of the execution of a PILOTS program with the machine learning component (offline), refer to the:
 * [PredictionTest Linear Regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-execution-example)
-* [PredictionTest Dynamic Bayes Classifier example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-dynamic-bayes-classifier-example)
-
-For a more complex example, refer to: 
-* [ATR72 weight_errorsim example](https://github.com/RPI-WCL/pilots/wiki/ATR72-execution-example).
+* [PredictionTest Dynamic Bayes Classifier example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-dynamic-bayes-classifier-example)
 
 # Additional Notes
 * The learning model (first command line argument) used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
