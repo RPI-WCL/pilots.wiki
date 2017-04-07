@@ -8,4 +8,3 @@
 
 ### Detailed examples:
 * [PredictionTest (simple)](https://github.com/RPI-WCL/pilots/wiki/ATR72-execution-example)
-* [ATR72 (complex)](https://github.com/RPI-WCL/pilots/wiki/ATR72-(online)-execution-example)
