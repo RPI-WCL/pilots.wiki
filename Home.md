@@ -4,7 +4,7 @@
 
 ### Overview
 
-For a general overview on training and implementing learning models, refer to the [Detailed Overview of Implementing Learning Model](https://github.com/RPI-WCL/pilots/wiki/Detailed-Overview-of-Execution) instructions. These will guide you 
+For a general overview on training and implementing learning models, refer to the [Detailed Overview of Implementing Learning Model](https://github.com/RPI-WCL/pilots/wiki/Detailed-Overview-of-Implementing-Learning-Model) instructions. These will guide you 
 
 
 ### Examples
