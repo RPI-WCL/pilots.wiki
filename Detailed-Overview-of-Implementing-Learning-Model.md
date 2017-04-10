@@ -57,7 +57,7 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
 
 Before implementing a new learning model in PILOTS, the model has to be trained offline. In order to train a new model for the machine learning component in the PILOTS project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
-Also, follow the specifications for the JSON schema file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
+Also, follow the specifications for the corresponding JSON schema file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md) and add the corresponding data file in the same directory as the schema file. Within this data, make sure that the input data is separated by adjacent columns and that the first row acts as the header.
 
 In [server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json), add the loading path of the “.estimator” file with the name to be exposed to the PILOTS program.
 For example, look at the [linear regression model component](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8) of the server.json file. 
@@ -75,6 +75,10 @@ After running the __engineIO__, the __server.json__ should be updated with the n
 # Add Data for Producers
 
 Make sure that the data that you intend to use for your producers in a simulation are stored in the [data directory](https://github.com/RPI-WCL/pilots/tree/learn_dev/data).
+
+Follow the format similar to [a.txt](https://github.com/RPI-WCL/pilots/blob/learn_dev/data/PredictionTest_twice/a.txt) from the [PredictionTest linear regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-regression-example).
+
+*Note: Notice that the first line of the file must be a header beginning with a pound sign (#). If you are expecting an output for the input, based on the learning model, then make sure to also include the label of the output similar to that defined in the model training data.*
 
 # Running Learning Model Server
 
