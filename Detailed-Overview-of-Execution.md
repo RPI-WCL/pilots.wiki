@@ -64,7 +64,7 @@ For example, look at the [linear regression model component](https://github.com/
 
 Finally, make sure that the id used is mapped to a given __sklearn__ learning model in *pilots/util/learningmodel/engine/scbase/algorithms.py* (for example, look at [line 6](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/scbase/algorithms.py#L6))
 
-Once this is done, execute the __engineIO__ from the *pilots/util/learningmodel/engine/* directory with the new JSON definition file as the command line argument:
+Once this is done, execute the __engineIO__ from the *pilots/util/learningmodel/engine/* directory with the new JSON definition file as the command line argument (this will train the model that you have defined based on your definition file, schema, and data):
 
 ```bash
 python engineIO.py <training definition file>
