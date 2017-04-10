@@ -11,7 +11,7 @@ The steps for executing a PILOTS program with a machine learning component are b
 
 1. Build a PILOTS jar file (from home directory)
 2. Configure CLASSPATH (from home directory)
-3. Train any new necessary learning models
+3. Train any new necessary learning models (offline)
 4. *(If using simulation)* Add Data for Producers
 5. Run the learning model server
 6. Compile and run the plt program with Producer and Output Handler
@@ -35,9 +35,9 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
   $ source setenv
   ~~~
 
-# Training a Learning Model
+# Training a Learning Model (Offline)
 
-In order to train a new model for the machine learning component in the PILOTS project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
+Before implementing a new learning model in PILOTS, the model has to be trained offline. In order to train a new model for the machine learning component in the PILOTS project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
 Also, follow the specifications for the JSON schema file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
 
