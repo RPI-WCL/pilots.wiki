@@ -43,7 +43,7 @@ Make sure that the following __data files__ are added to *data/PredictionTest_tw
 
 ## Run the Output Handler:
 
-In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*
+In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest_twice*
 
 ## Compile and Run the PLT file:
 
