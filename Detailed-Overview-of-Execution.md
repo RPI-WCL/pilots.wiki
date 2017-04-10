@@ -19,7 +19,7 @@ The steps for executing a PILOTS program with a machine learning component are b
 
 # Build a PILOTS jar file
 
-  In `$PILOTS_HOME`, run the [build script](https://github.com/RPI-WCL/pilots/blob/learn_dev/build.sh):
+  In `$PILOTS_HOME`, run the [build script](https://github.com/RPI-WCL/pilots/blob/learn_dev/build.sh)
   ~~~
   $ ./build.sh    // (for Windows, use build.bat instead)
   ~~~
@@ -60,7 +60,7 @@ Make sure that the data that you intend to use for your producers in a simulatio
 
 # Running Learning Model Server
 
-A socket connection must be made with the learning model server client in order to interact with the PILOTS machine learning component. Therefore, before running the __plt__ program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*:
+A socket connection must be made with the learning model server client in order to interact with the PILOTS machine learning component. Therefore, before running the __plt__ program, run the learning model server by executing the __server.sh__ script in *pilots/util/learningmodel/*
 
 ```bash
 ./server.sh
