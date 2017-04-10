@@ -7,15 +7,33 @@ Running a PILOTS program entails updating the machine learning server, generatin
 [[images/interaction_diagram.png]]
 *Overview of Interaction with Machine Learning Component*
 
-The steps for executing a PILOTS program with a machine learning component are broken down as follows:
+The steps for interacting with the machine learning component of PILOTS are as follows:
 
-1. Build a PILOTS jar file (from home directory)
-2. Configure CLASSPATH (from home directory)
-3. Train any new necessary learning models (offline)
-4. *(If using simulation)* Add Data for Producers
-5. Run the learning model server
-6. Compile and run the plt program with Producer and Output Handler
-7. *(If using simulation)* Output producer data to Output Handler
+1. Installation of Necessary Packages
+2. Build a PILOTS jar file (from home directory)
+3. Configure CLASSPATH (from home directory)
+4. Train any new necessary learning models (offline)
+5. *(If using simulation)* Add Data for Producers
+6. Run the learning model server
+7. Compile and run the plt program with Producer and Output Handler
+8. *(If using simulation)* Output producer data to Output Handler
+
+# Installation of Necessary Packages
+
+Make sure to install the following before working with the learning model component of PILOTS:
+
+1. [python-pip](https://pypi.python.org/pypi/pip)
+2. [python-matplotlib](http://matplotlib.org/)
+3. [virtualenv](https://virtualenv.pypa.io/en/stable/)
+
+
+Then simply run at the root directory of the project:
+
+~~~
+virtualenv .
+source bin/activate
+pip install -r requirements.txt
+~~~
 
 # Build a PILOTS jar file
 
