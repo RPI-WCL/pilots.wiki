@@ -11,19 +11,19 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
 
 ## Add definition for linear regression model:
 
-* Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*:
+* Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*
   * [regression_twice.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilhttps://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/definitions/regression_twice.json)
 
-* Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/definitions*:
+* Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/definitions*
   * [twice_schema.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_schema.json)
 
-* Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data*: 
+* Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data* 
   * [twice_training.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/twice_training.csv)
     * *(Notice that this data file maintains an approximate linear pattern of __b = 2a__ with some variation.)*
 
 * Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L9-L14).
 
-* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/scbase/algorithms.py#L7).
+* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/scbase/algorithms.py#L7)
 
 * In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
 ```bash
@@ -37,13 +37,13 @@ In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/l
 
 ## Add Data for Producers
 
-Make sure that the following __data files__ are added to *data/PredictionTest_twice*:
+Make sure that the following __data files__ are added to *data/PredictionTest_twice*
 * [a.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_twice/a.txt)
 * [c.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_twice/c.txt)
 
 ## Run the Output Handler:
 
-In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*.
+In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*
 
 ## Compile and Run the PLT file:
 
@@ -52,18 +52,18 @@ In __Terminal 3__, compile __[PredictionTest_twice.plt](https://github.com/RPI-W
 plcsim PredictionTest_twice.plt
 ```
 
-In __Terminal 3__, compile the generated __PredictionTest_twice.java__ in *examples_new_grammar/PredictionTest_twice*:
+In __Terminal 3__, compile the generated __PredictionTest_twice.java__ in *examples_new_grammar/PredictionTest_twice*
 ```bash
 javac PredictionTest_twice.java
 ```
 
-In __Terminal 3__, execute the new PredictionTest_twice class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_twice](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twice)__ in *examples_new_grammar/PredictionTest_twice*.
+In __Terminal 3__, execute the new PredictionTest_twice class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_twice](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twice)__ in *examples_new_grammar/PredictionTest_twice*
 
 (Notice that the classpath is defined within this execution script.)
 
 ## Run the Producer:
 
-In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples_new_grammar/PredictionTest_twice*.
+In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples_new_grammar/PredictionTest_twice*
 
 ## Output simulated data to the Output Handler:
 
