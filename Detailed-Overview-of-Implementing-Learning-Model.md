@@ -121,7 +121,7 @@ For some simple examples of the execution of a PILOTS program with the machine l
 # Additional Notes
 * The learning model (first command line argument) used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
 
-(In the ATR72 example, the id __linear__ was used in both the [ATR72.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
+(In the following example, the id __linear__ was used in both the [ATR72.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
 
 [[images/id_comparison_v2.png]]
 
