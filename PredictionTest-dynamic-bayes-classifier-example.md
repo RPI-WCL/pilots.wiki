@@ -23,18 +23,18 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
 ## Add definition for dynamic Bayes classifier model:
 
 * Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*
-  * [bayes_prediction_test.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/definitions/bayes_prediction_test.json)
+  * [bayes_prediction_test.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/bayes_prediction_test.json)
 
 * Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/data*
-  * [prediction_test_mode_schema.json](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/prediction_test_mode_schema.json)
+  * [prediction_test_mode_schema.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/prediction_test_mode_schema.json)
 
 * Make sure the following __data file__ is added to *pilots/util/learningmodel/engine/data* 
-  * [prediction_test_mode.csv](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/data/prediction_test_mode.csv)
+  * [prediction_test_mode.csv](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/prediction_test_mode.csv)
     * *(Notice that this data file classifies mode 0 when b/a=2 and mode 1 when b/a=3.)*
 
-* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/server.json#L15-L20).
+* Make sure __server.json__ in *pilots/util/learningmodel/engine* is edited to include the new learning model by adding [these lines](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L15-L20).
 
-* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/prediction_test/pilots/util/learningmodel/engine/scbase/algorithms.py#L10)
+* Make sure the learning model id is correctly mapped to __sklearn__ learning model in [pilots/util/learningmodel/engine/scbase/algorithms.py](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/scbase/algorithms.py#L10)
 
 * In __Terminal 1__, run the engineIO with the new learning model definition (while in *pilots/util/learningmodel/engine*):
 ```bash
@@ -49,15 +49,15 @@ In In __Terminal 1__, run __[server.sh](https://github.com/RPI-WCL/pilots/blob/l
 ## Add Data for Producers
 
 Make sure that the following __data file__ is added to *data/PredictionTest_mode*
-* [data.txt](https://github.com/RPI-WCL/pilots/blob/prediction_test/data/PredictionTest_mode/data.txt)
+* [data.txt](https://github.com/RPI-WCL/pilots/blob/learn_dev/data/PredictionTest_mode/data.txt)
 
 ## Run the Output Handler:
 
-In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*
+In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest*
 
 ## Compile and Run the PLT file:
 
-In __Terminal 3__, compile __[PredictionTest_mode.plt](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_mode/PredictionTest_mode.plt)__ in *examples_new_grammar/PredictionTest_mode* using the command:
+In __Terminal 3__, compile __[PredictionTest_mode.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_mode/PredictionTest_mode.plt)__ in *examples_new_grammar/PredictionTest_mode* using the command:
 ```bash
 plcsim PredictionTest_mode.plt
 ```
@@ -67,13 +67,13 @@ In __Terminal 3__, compile the generated __PredictionTest_mode.java__ in *exampl
 javac PredictionTest_mode.java
 ```
 
-In __Terminal 3__, execute the new PredictionTest_mode class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_mode](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_mode/PredictionTest_mode)__ in *examples_new_grammar/PredictionTest_mode*
+In __Terminal 3__, execute the new PredictionTest_mode class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_mode](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_mode/PredictionTest_mode)__ in *examples_new_grammar/PredictionTest_mode*
 
 (Notice that the classpath is defined within this execution script.)
 
 ## Run the Producer:
 
-In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_modeProducer](https://github.com/RPI-WCL/pilots/blob/prediction_test/examples_new_grammar/PredictionTest_mode/PredictionTest_modeProducer)__ in *examples_new_grammar/PredictionTest_mode*
+In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_modeProducer](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_mode/PredictionTest_modeProducer)__ in *examples_new_grammar/PredictionTest_mode*
 
 ## Output simulated data to the Output Handler:
 
