@@ -16,7 +16,7 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
 ## Add definition for linear regression model:
 
 * Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*
-  * [regression_twice.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilhttps://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/regression_twice.json)
+  * [regression_twice.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/definitions/regression_twice.json)
 
 * Make sure the following __schema file__ is added to *pilots/util/learningmodel/engine/data*
   * [twice_schema.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/data/twice_schema.json)
