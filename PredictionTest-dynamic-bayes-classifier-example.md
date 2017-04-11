@@ -1,3 +1,14 @@
+# Overview
+
+In this example, a Bayes classifier learning model will be trained to 2 modes of relationships between b and a.
+
+| Mode| Relationship |
+| ---- |:-----------:|
+|  0   |   b/a = 2   |
+|  1   |   b/a = 3   |
+
+After training the model, this dynamic learning model will be tested with some input data and will be able to recognize when the input data matches these 2 trained modes as well as 2 new modes (which will be automatically categorized as mode 2 and mode 3.
+
 # Complete the following steps:
 
 ## Build a PILOTS jar file
