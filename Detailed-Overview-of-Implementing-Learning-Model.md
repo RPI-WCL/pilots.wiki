@@ -1,6 +1,6 @@
 # Overview
 
-This page details instructions on how to execute a given PILOTS example and serves as a guide for constructing and implementing new learning models. 
+This page details instructions on how to execute a given PILOTS example with machine learning and serves as a guide for constructing and implementing new learning models. 
 
 Running a PILOTS program entails updating the machine learning server, generating new estimator files with new learning model definitions (with corresponding data), and using a PILOTS script to interact with the server to predict results using predefined models.
 
