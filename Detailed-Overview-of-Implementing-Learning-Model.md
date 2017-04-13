@@ -1,9 +1,5 @@
 # Overview
 
-__In order to follow along with this guide, make sure to refer to the [learn_dev](https://github.com/RPI-WCL/pilots/tree/learn_dev) branch of this project.__
-
-*Note: If the __learn_dev__ branch is not visible, refer to the following [forum](http://stackoverflow.com/questions/67699/how-to-clone-all-remote-branches-in-git)*
-
 This page details instructions on how to execute a given PILOTS example and serves as a guide for constructing and implementing new learning models. 
 
 Running a PILOTS program entails updating the machine learning server, generating new estimator files with new learning model definitions (with corresponding data), and using a PILOTS script to interact with the server to predict results using predefined models.
