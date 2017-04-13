@@ -13,6 +13,14 @@ In this example, a new linear regression learning model will be trained to recog
   
 After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` directory.
 
+## Configure aliases
+
+  In order to make sure that aliases for the PLC and PLCSIM compiler commands are correctly figured as well as the definition of $PILOTS_HOME, make sure that you are in the [*root directory*](https://github.com/RPI-WCL/pilots/tree/learn_dev) of the project and then use the following command:
+
+~~~
+source setenv
+~~~
+
 ## Add definition for linear regression model:
 
 * Make sure the following __definition file__ is added to *pilots/util/learningmodel/engine/definitions*
