@@ -55,27 +55,27 @@ Make sure that the following __data files__ are added to *data/PredictionTest_tw
 
 ## Run the Output Handler:
 
-In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_twice/outputHandler)__ in *examples_new_grammar/PredictionTest_twice*
+In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples/PredictionTest_twice/outputHandler)__ in *examples/PredictionTest_twice*
 
 ## Compile and Run the PLT file:
 
-In __Terminal 3__, compile __[PredictionTest_twice.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_twice/PredictionTest_twice.plt)__ in *examples_new_grammar/PredictionTest_twice* using the command:
+In __Terminal 3__, compile __[PredictionTest_twice.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples/PredictionTest_twice/PredictionTest_twice.plt)__ in *examples/PredictionTest_twice* using the command:
 ```bash
 plcsim PredictionTest_twice.plt
 ```
 
-In __Terminal 3__, compile the generated __PredictionTest_twice.java__ in *examples_new_grammar/PredictionTest_twice*
+In __Terminal 3__, compile the generated __PredictionTest_twice.java__ in *examples/PredictionTest_twice*
 ```bash
 javac PredictionTest_twice.java
 ```
 
-In __Terminal 3__, execute the new PredictionTest_twice class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_twice](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_twice/PredictionTest_twice)__ in *examples_new_grammar/PredictionTest_twice*
+In __Terminal 3__, execute the new PredictionTest_twice class file with the appropriate arguments. To simplify this process, execute the script __[PredictionTest_twice](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples/PredictionTest_twice/PredictionTest_twice)__ in *examples/PredictionTest_twice*
 
 (Notice that the classpath is defined within this execution script.)
 
 ## Run the Producer:
 
-In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples_new_grammar/PredictionTest_twice*
+In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples/PredictionTest_twice*
 
 ## Output simulated data to the Output Handler:
 
