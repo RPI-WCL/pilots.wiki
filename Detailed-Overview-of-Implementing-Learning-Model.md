@@ -11,7 +11,7 @@ The steps for interacting with the machine learning component of PILOTS are as f
 
 1. Installation of Necessary Packages
 2. Build a PILOTS jar file (from home directory)
-3. Configure CLASSPATH (from home directory)
+3. Configure aliases (from home directory)
 4. Train any new necessary learning models (offline)
 5. *(If using simulation)* Add Data for Producers
 6. Run the learning model server
@@ -50,14 +50,14 @@ pip install -r requirements.txt
   
 After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` directory.
 
-# Configure CLASSPATH 
+# Configure aliases
 
-  When using the PILOTS libraries, be sure that your java CLASSPATH includes the three .jar files found in `$PILOTS_HOME/lib` (i.e., jfreechar-1.0.14.jar, jcommon-1.0.17.jar, and pilots.jar). 
-  
- An example of setting the CLASSPATH along with some recommended aliases has been provided in the [`$PILOTS_HOME/setenv`](https://github.com/RPI-WCL/pilots/blob/learn_dev/setenv) script. To use it, run
-  ~~~
-  $ source setenv
-  ~~~
+  In order to make sure that aliases for the PLC and PLCSIM compiler commands are correctly figured as well as the definition of $PILOTS_HOME, make sure that you are in the [*root directory*](https://github.com/RPI-WCL/pilots/tree/learn_dev) of the project and then use the following command:
+
+~~~
+source setenv
+~~~
+
 
 # Training a Learning Model (Offline)
 
