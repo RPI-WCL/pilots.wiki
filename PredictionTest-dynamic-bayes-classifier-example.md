@@ -9,6 +9,8 @@ In this example, a Bayes classifier learning model will be trained to 2 modes of
 
 After training the model, this dynamic learning model will be tested with some input data and will be able to recognize when the input data matches these 2 trained modes as well as 2 new modes (which will be automatically categorized as mode 2 and mode 3.
 
+*Note: The following commands shown for the command line are assumed to be implemented in the bash shell* 
+
 # Complete the following steps:
 
 ## Build a PILOTS jar file
