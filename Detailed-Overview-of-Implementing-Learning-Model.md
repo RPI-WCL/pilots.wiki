@@ -11,7 +11,7 @@ Running a PILOTS program entails updating the machine learning server, generatin
 
 The steps for interacting with the machine learning component of PILOTS are as follows:
 
-1. Installation of Necessary Packages
+1. Installation of necessary packages
 2. Build a PILOTS jar file (from home directory)
 3. Configure aliases (from home directory)
 4. Train any new necessary learning models (offline)
