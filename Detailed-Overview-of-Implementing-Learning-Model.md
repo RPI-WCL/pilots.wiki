@@ -4,6 +4,8 @@ This page details instructions on how to execute a given PILOTS example with mac
 
 Running a PILOTS program entails updating the machine learning server, generating new estimator files with new learning model definitions (with corresponding data), and using a PILOTS script to interact with the server to predict results using predefined models.
 
+*Note: The following commands shown for the command line are assumed to be implemented in the bash shell* 
+
 [[images/interaction_diagram.png]]
 *Overview of Interaction with Machine Learning Component*
 
