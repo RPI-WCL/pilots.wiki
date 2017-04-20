@@ -2,6 +2,8 @@
 
 In this example, a new linear regression learning model will be trained to recognize the relationship b=2*a. Then, this this learning model will be implemented and the learned relationship will be compared to another output, generated __from c.txt__, which is similar to [b.txt](https://github.com/RPI-WCL/pilots/blob/learn_dev/data/Twice/b.txt) from the Twice (simulated mode) example found from the [PILOTS tutorial examples page](http://wcl.cs.rpi.edu/pilots/tutorial/examples.html). As such, this example will produce an output similar to the Twice (simulated mode) example.
 
+*Note: The following commands shown for the command line are assumed to be implemented in the bash shell* 
+
 # Complete the following steps:
 
 ## Build a PILOTS jar file
