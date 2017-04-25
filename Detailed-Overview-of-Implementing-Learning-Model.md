@@ -28,14 +28,14 @@ Make sure to install the following before working with the learning model compon
 2. [virtualenv](https://virtualenv.pypa.io/en/stable/)
 
 
-Then simply run at the [root directory](https://github.com/RPI-WCL/pilots/tree/learn_dev) of the project:
+Then simply run at the [root directory](https://github.com/RPI-WCL/pilots/tree/master) of the project:
 
 ~~~
 virtualenv .
 source bin/activate
 ~~~
 
-Finally run the following in the [*pilots/util/learningmodel/*](https://github.com/RPI-WCL/pilots/tree/learn_dev/pilots/util/learningmodel) directory:
+Finally run the following in the [*pilots/util/learningmodel/*](https://github.com/RPI-WCL/pilots/tree/master/pilots/util/learningmodel) directory:
 
 ~~~
 pip install -r requirements.txt
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 
 # Build a PILOTS jar file
 
-  In `$PILOTS_HOME`, run the [build script](https://github.com/RPI-WCL/pilots/blob/learn_dev/build.sh)
+  In `$PILOTS_HOME`, run the [build script](https://github.com/RPI-WCL/pilots/blob/master/build.sh)
   ~~~
   $ ./build.sh    // (for Windows, use build.bat instead)
   ~~~
@@ -53,7 +53,7 @@ After doing so, pilots.jar will be created under the `$PILOTS_HOME/lib` director
 
 # Configure aliases
 
-  In order to make sure that aliases for the PLC and PLCSIM compiler commands are correctly figured as well as the definition of $PILOTS_HOME, make sure that you are in the [*root directory*](https://github.com/RPI-WCL/pilots/tree/learn_dev) of the project and then use the following command:
+  In order to make sure that aliases for the PLC and PLCSIM compiler commands are correctly figured as well as the definition of $PILOTS_HOME, make sure that you are in the [*root directory*](https://github.com/RPI-WCL/pilots/tree/master) of the project and then use the following command:
 
 ~~~
 source setenv
@@ -62,14 +62,14 @@ source setenv
 
 # Training a Learning Model (Offline)
 
-Before implementing a new learning model in PILOTS, the model has to be trained offline. In order to train a new model for the machine learning component in the PILOTS project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md)
+Before implementing a new learning model in PILOTS, the model has to be trained offline. In order to train a new model for the machine learning component in the PILOTS project, follow the specifications for the JSON definition file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/README.md)
 
-Also, follow the specifications for the corresponding JSON schema file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/README.md) and add the corresponding data file in the same directory as the schema file. Within this data, make sure that the input data is separated by adjacent columns and that the first row acts as the header.
+Also, follow the specifications for the corresponding JSON schema file that are detailed in the [README in the learningmodel directory.](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/README.md) and add the corresponding data file in the same directory as the schema file. Within this data, make sure that the input data is separated by adjacent columns and that the first row acts as the header.
 
-In [server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json), add the loading path of the “.estimator” file with the name to be exposed to the PILOTS program.
-For example, look at the [linear regression model component](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L3-L8) of the server.json file. 
+In [server.json](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/engine/server.json), add the loading path of the “.estimator” file with the name to be exposed to the PILOTS program.
+For example, look at the [linear regression model component](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/engine/server.json#L3-L8) of the server.json file. 
 
-Finally, make sure that the id used is mapped to a given __sklearn__ learning model in *pilots/util/learningmodel/engine/scbase/algorithms.py* (for example, look at [line 6](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/scbase/algorithms.py#L6))
+Finally, make sure that the id used is mapped to a given __sklearn__ learning model in *pilots/util/learningmodel/engine/scbase/algorithms.py* (for example, look at [line 6](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/engine/scbase/algorithms.py#L6))
 
 Once this is done, execute the __engineIO__ from the *pilots/util/learningmodel/engine/* directory with the new JSON definition file as the command line argument (this will train the model that you have defined based on your definition file, schema, and data):
 
@@ -81,9 +81,9 @@ After running the __engineIO__, the __server.json__ should be updated with the n
 
 # Add Data for Producers
 
-Make sure that the data that you intend to use for your producers in a simulation are stored in the [data directory](https://github.com/RPI-WCL/pilots/tree/learn_dev/data).
+Make sure that the data that you intend to use for your producers in a simulation are stored in the [data directory](https://github.com/RPI-WCL/pilots/tree/master/data).
 
-Follow the format similar to [a.txt](https://github.com/RPI-WCL/pilots/blob/learn_dev/data/PredictionTest_twice/a.txt) from the [PredictionTest linear regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-regression-example).
+Follow the format similar to [a.txt](https://github.com/RPI-WCL/pilots/blob/master/data/PredictionTest_twice/a.txt) from the [PredictionTest linear regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-regression-example).
 
 *Note: Notice that the first line of the file must be a header beginning with a pound sign (#). If you are expecting an output for the input, based on the learning model, then make sure to also include the label of the output similar to that defined in the model training data.*
 
@@ -120,10 +120,10 @@ For some simple examples of the execution of a PILOTS program with the machine l
 * [PredictionTest Dynamic Bayes Classifier example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-dynamic-bayes-classifier-example)
 
 # Additional Notes
-* The learning model (first command line argument) used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json)
+* The learning model (first command line argument) used in the __predict__ function in a __plt__ file must refer to the specific corresponding id in [pilots/util/learningmodel/engine/server.json](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/engine/server.json)
 
-(In the following example, the id __linear__ was used in both the [ATR72.plt](https://github.com/RPI-WCL/pilots/blob/learn_dev/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/learningmodel/engine/server.json#L4)) 
+(In the following example, the id __linear__ was used in both the [ATR72.plt](https://github.com/RPI-WCL/pilots/blob/master/examples_new_grammar/weight_errorsim/without_cruise_detection/ATR72.plt#L4) and the [server.json file](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/learningmodel/engine/server.json#L4)) 
 
 [[images/id_comparison_v2.png]]
 
-* There is no compilation step for the output handler and for the producer because it is assumed that the corresponding java files are already compiled in a separate directory (i.e. [pilots/util/ChartServer.java](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/ChartServer.java) and [pilots/util/FileInputProducer.java](https://github.com/RPI-WCL/pilots/blob/learn_dev/pilots/util/FileInputProducer.java))
+* There is no compilation step for the output handler and for the producer because it is assumed that the corresponding java files are already compiled in a separate directory (i.e. [pilots/util/ChartServer.java](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/ChartServer.java) and [pilots/util/FileInputProducer.java](https://github.com/RPI-WCL/pilots/blob/master/pilots/util/FileInputProducer.java))
