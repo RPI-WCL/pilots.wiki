@@ -113,7 +113,7 @@ Once the previous procedures are completed, follow these 3 main steps:
 
 If a simulation is being run, go back to the terminal running the class generated from the plt file, and press __enter__. (After this, some warning messages may appear in this terminal, but they do not hinder the simulation.)
 
-# Examples
+# Learning Model Examples
 
 For some simple examples of the execution of a PILOTS program with the machine learning component (offline), refer to the:
 * [PredictionTest Linear Regression example](https://github.com/RPI-WCL/pilots/wiki/PredictionTest-linear-regression-example)
