@@ -57,11 +57,11 @@ Make sure that the following __data files__ are added to *data/PredictionTest_tw
 
 ## Run the Output Handler:
 
-In __Terminal 2__, make sure to call __source setenv__ from [root directory](https://github.com/RPI-WCL/pilots), and then execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/outputHandler)__ in *examples/PredictionTest_twice*
+In __Terminal 2__, make sure to call __source setenv__ from the [root directory](https://github.com/RPI-WCL/pilots), and then execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/outputHandler)__ in *examples/PredictionTest_twice*
 
 ## Compile and Run the PLT file:
 
-In __Terminal 3__, make sure to call __source setenv__ from [root directory](https://github.com/RPI-WCL/pilots), and then compile __[PredictionTest_twice.plt](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/PredictionTest_twice.plt)__ in *examples/PredictionTest_twice* using the command:
+In __Terminal 3__, make sure to call __source setenv__ from the [root directory](https://github.com/RPI-WCL/pilots), and then compile __[PredictionTest_twice.plt](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/PredictionTest_twice.plt)__ in *examples/PredictionTest_twice* using the command:
 ```bash
 plcsim PredictionTest_twice.plt
 ```
@@ -77,7 +77,7 @@ In __Terminal 3__, execute the new PredictionTest_twice class file with the appr
 
 ## Run the Producer:
 
-In __Terminal 4__, make sure to call __source setenv__ from [root directory](https://github.com/RPI-WCL/pilots), and then (in order to produce the simulation) execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples/PredictionTest_twice*
+In __Terminal 4__, make sure to call __source setenv__ from the [root directory](https://github.com/RPI-WCL/pilots), and then (in order to produce the simulation) execute __[PredictionTest_twiceProducer](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/PredictionTest_twiceProducer)__ in *examples/PredictionTest_twice*
 
 ## Output simulated data to the Output Handler:
 
