@@ -63,11 +63,11 @@ Make sure that the following __data file__ is added to *data/PredictionTest_mode
 
 ## Run the Output Handler:
 
-In __Terminal 2__, execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/outputHandler)__ in *examples/PredictionTest*
+In __Terminal 2__, make sure to call __source setenv__ from [root directory](https://github.com/RPI-WCL/pilots), and then execute __[outputHandler](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_twice/outputHandler)__ in *examples/PredictionTest*
 
 ## Compile and Run the PLT file:
 
-In __Terminal 3__, compile __[PredictionTest_mode.plt](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_mode/PredictionTest_mode.plt)__ in *examples/PredictionTest_mode* using the command:
+In __Terminal 3__, make sure to call __source setenv__ from [root directory](https://github.com/RPI-WCL/pilots), and then compile __[PredictionTest_mode.plt](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_mode/PredictionTest_mode.plt)__ in *examples/PredictionTest_mode* using the command:
 ```bash
 plcsim PredictionTest_mode.plt
 ```
@@ -83,7 +83,7 @@ In __Terminal 3__, execute the new PredictionTest_mode class file with the appro
 
 ## Run the Producer:
 
-In __Terminal 4__, in order to produce the simulation, execute __[PredictionTest_modeProducer](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_mode/PredictionTest_modeProducer)__ in *examples/PredictionTest_mode*
+In __Terminal 4__, make sure to call __source setenv__ from [root directory](https://github.com/RPI-WCL/pilots), and then (in order to produce the simulation) execute __[PredictionTest_modeProducer](https://github.com/RPI-WCL/pilots/blob/master/examples/PredictionTest_mode/PredictionTest_modeProducer)__ in *examples/PredictionTest_mode*
 
 ## Output simulated data to the Output Handler:
 
