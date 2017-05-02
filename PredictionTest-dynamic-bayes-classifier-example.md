@@ -93,6 +93,6 @@ In __Terminal 3__, press __enter__. (After this, some warning messages may appea
 
 If these steps are executed correctly, you should observe the following output in the __Output Handler__ (terminal 2):
 
-[[images/bayes_mode_output.png]]
+[[images/bayes_predict_new_format.png]]
 
 Notice in this output that modes 0 and 1 were correctly identified in the appropriate moments in the input data (from the producer). Additionally, 2 new modes were dynamically discovered when (b/a) fell into significantly new patterns (which were b/a=4 and b/a=0.5).
